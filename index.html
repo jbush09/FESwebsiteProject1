@@ -1,11 +1,92 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    Justin
+    <section>
+        <nav>
+            <img src="HTML Practise Assets/FES.svg" class="logo" alt="">
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#discord">Discord</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <header>
+            <div class="row">
+                <div class="home__description">
+                    <h1>Best place to learn frontend</h1>
+                    <p class="subheader">Go from being an absolute beginner to a job ready frontend developer with our structured curriculum, interactive lessons, and real-world projects.</p>
+                    <button class="home__description--button">Start now</button>
+                </div>
+                <figure>
+                    <img src="HTML Practise Assets/laptop.png" alt="Home page image">
+                </figure>
+            </div>
+        </header>
+    </section>
+
+    <main>
+        <section id="about">
+            <h2>About</h2>
+            <div class="row">
+                <div class="section_description">
+                    <div class="section__description--wrapper">
+                        <p class="section__description--para">FES is a comprehensive platform designed to help individuals learn frontend development from scratch.</p> 
+                         <p class="section__description--para">Our curriculum covers everything from HTML, CSS, and JavaScript to advanced topics like frameworks and libraries.</p>
+                    </div>
+                    <figure class="about__img--wrapper">
+                        <img src="HTML Practise Assets/about.jpg" alt="About FES image">
+                    </figure>
+                </div>
+          </div>
+        </section>
+
+        <section id="discord">
+            <h2>Discord</h2>
+            <div class="row">
+                <div class="section_description">     
+                    <figure class="about__img--wrapper">
+                        <img src="HTML Practise Assets/discord.png" alt="Discord community image">
+                    </figure>
+                    <div class="section__description--wrapper">
+                        <p class="section__description--para">Connect with fellow learners, ask questions, and get support from experienced developers in our vibrant Discord community.</p>
+                        <button class="discord--button">Join Discord</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>    
+            <form action="">
+                <span>Email</span>
+                <input type="email" placeholder="Enter your email">
+                <span>Message</span>
+                <textarea placeholder="Cool website, lets get connected!"></textarea>
+                <button type="submit">Contact Us!</button>
+            </form>
+        </section>
+    </main> 
+
+    <footer>
+        <img class="footer__logo" src="HTML Practise Assets/FES.svg" alt="FES logo">
+        <div class="footer__links">
+            <ul>
+                <li><a class="footer__link" href="#about">About</a></li>
+                <li><a class="footer__link" href="#discord">Discord</a></li>
+                <li><a class="footer__link" href="#contact">Contact</a></li>
+                <li><a class="footer__link" href="">Courses</a></li>
+            </ul>
+        </div>
+        <p>&copy; 2024 FES. All rights reserved.</p>
 </body>
+
 </html>
